@@ -125,57 +125,26 @@ body {
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply bg-white text-ink;
   }
 }
 
-
-/*@keyframes ripple {*/
-/*  0% {*/
-/*    box-shadow: 0 0 0 0 rgba(0, 128, 0, 0.4);*/
-/*  }*/
-/*  100% {*/
-/*    box-shadow: 0 0 0 20px rgba(0, 128, 0, 0);*/
-/*  }*/
-/*}*/
-
-/*.ripple-animation {*/
-/*  animation: ripple 1.5s infinite;*/
-/*}*/
-
-.ripple-wrapper {
-  position: relative;
-  color: var(--ripple-color, #22c55e);
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .h2 { @apply text-2xl font-bold tracking-tight sm:text-3xl; }
+  .label { @apply block text-sm font-semibold; }
+  .field { @apply mt-1 block h-12 w-full min-w-0 rounded-md border border-field bg-white px-3 text-base font-normal text-ink placeholder:text-[#66707c]; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center rounded-md bg-brand px-6 py-3 text-center font-bold text-ink hover:bg-[#f7935f]; }
+  .link { @apply inline-flex min-h-11 items-center underline underline-offset-4; }
 }
 
-.ripple-wrapper::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  background: currentColor;
-  opacity: 0.4;
-  animation: rippleAfter 1.5s ease-out infinite;
+:where(a, button, input, select, summary):focus-visible {
+  outline: 3px solid #2f7de1;
+  outline-offset: 2px;
 }
 
-@keyframes rippleAfter {
-  0% {
-    transform: scale(1);
-    opacity: 0.4;
-  }
-  100% {
-    transform: scale(2.5);
-    opacity: 0;
-  }
-}
+summary::-webkit-details-marker { display: none; }
 
-.clip-text {
-  clip-path: polygon(20% 0%, 80% 0%, 100% 100%, 0% 100%);
-}
-
-@media (max-width: 400px) {
-  .hide-padding-after-400 {
-    padding-left: 4px !important;
-    padding-right: 0 !important;
-  }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
 }

@@ -9,11 +9,19 @@ const config: Config = {
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
-    "*.{js,ts,jsx,tsx,mdx}"
+    "./lib/**/*.{ts,tsx}"
   ],
   theme: {
   	extend: {
   		colors: {
+  			ink: '#14202f',
+  			brand: '#f58a55',
+  			rust: '#b8430f',
+  			mist: '#c9d3df',
+  			soft: '#4d5967',
+  			line: '#d9dfe6',
+  			field: '#7c8896',
+  			tint: '#f1f4f8',
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {
