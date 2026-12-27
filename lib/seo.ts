@@ -28,7 +28,8 @@ export function metadataFor(lang: Lang, slug = ""): Metadata {
     twitter: { card: "summary_large_image", title: page.metaTitle, description: page.metaDescription, images: ["/og.png"] },
     icons: { icon: "/icon.svg" },
     verification: {
-      google: "ZVP3PoO1QjQdYrlRRf9m566B4Y0LauI67NgQTxMhk1U",
+      // One code per Google account that manages the site in Search Console.
+      google: ["ZVP3PoO1QjQdYrlRRf9m566B4Y0LauI67NgQTxMhk1U", "AxzDag5Jjf0J4OukqY6VgOPdOopop3ywZ-9I1fn4JNE"],
       other: { "facebook-domain-verification": "p0peu1m38q3o0fu4aa2u669fnu2aa6" },
     },
   };
